@@ -4,7 +4,7 @@ Open-source repos referenced during the design and build of richfolio. Read thes
 
 ---
 
-## [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) ⭐ ~15k
+## 🥇 [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) ⭐ ~15k
 
 > Angular + NestJS + Prisma + TypeScript
 
@@ -20,7 +20,7 @@ The gold standard open-source wealth management app. You don't want to *use* it 
 
 ---
 
-## [hvkshetry/agentic-investment-management](https://github.com/hvkshetry/agentic-investment-management)
+## 🥈 [hvkshetry/agentic-investment-management](https://github.com/hvkshetry/agentic-investment-management)
 
 > TypeScript + Claude Code + MCP agents
 
@@ -34,7 +34,7 @@ Built specifically for Claude Code with slash commands like `/daily-check` and `
 
 ---
 
-## [gadicc/yahoo-finance2](https://github.com/gadicc/yahoo-finance2) ⭐ ~1.5k
+## 🥉 [gadicc/yahoo-finance2](https://github.com/gadicc/yahoo-finance2) ⭐ ~1.5k
 
 > The actual TypeScript library used for all price and fundamentals fetching
 
@@ -57,7 +57,7 @@ Not a portfolio app but the core dependency. Fully typed, actively maintained, w
 
 ---
 
-## [T1mn/MarketPulse](https://github.com/T1mn/MarketPulse) ⭐ 234
+## 🎖️ [T1mn/MarketPulse](https://github.com/T1mn/MarketPulse) ⭐ 234
 
 > Python + Gemini AI + Finnhub + push notifications
 

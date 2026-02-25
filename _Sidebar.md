@@ -1,9 +1,6 @@
-**[Home](Home)**
+# Richfolio Wiki
 
----
-
-**Documentation**
-
+- [Home](Home)
 - [Features](Features)
 - [Getting Started](Getting-Started)
 - [Configuration](Configuration)
@@ -11,4 +8,5 @@
 - [Deployment](Deployment)
 - [How It Works](How-It-Works)
 - [Troubleshooting](Troubleshooting)
+- [Setup](Setup)
 - [References](References)
