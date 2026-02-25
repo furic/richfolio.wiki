@@ -12,10 +12,12 @@ Get Richfolio running locally in under 5 minutes.
 
 ---
 
-## Install
+## Fork & Install
+
+**Recommended:** [Fork the repo](https://github.com/furic/richfolio/fork) first so you can use GitHub Actions for automated daily briefs, intraday alerts, and weekly reports. Then clone your fork:
 
 ```bash
-git clone https://github.com/furic/richfolio.git
+git clone https://github.com/YOUR_USERNAME/richfolio.git
 cd richfolio
 npm install
 ```
@@ -30,7 +32,7 @@ npm install
 cp config.example.json config.json
 ```
 
-Edit `config.json` with your target allocations and current holdings. See [Configuration](Configuration) for the full field reference.
+Edit `config.json` with your target allocations and current holdings. See [Configuration](configuration) for the full field reference.
 
 ### API Keys (`.env`)
 
@@ -38,7 +40,7 @@ Edit `config.json` with your target allocations and current holdings. See [Confi
 cp .env.example .env
 ```
 
-Add your API keys. At minimum you need `RESEND_API_KEY` and `RECIPIENT_EMAIL`. See [API Keys](API-Keys) for step-by-step instructions for each service.
+Add your API keys. At minimum you need `RESEND_API_KEY` and `RECIPIENT_EMAIL`. See [API Keys](api-keys) for step-by-step instructions for each service.
 
 ---
 
@@ -61,6 +63,6 @@ Check your email and Telegram for the results.
 
 ## What's Next
 
-- [Configuration](Configuration) — customize your portfolio allocations
-- [API Keys](API-Keys) — set up Resend, NewsAPI, Gemini, and Telegram
-- [Deployment](Deployment) — automate with GitHub Actions
+- [Configuration](configuration) — customize your portfolio allocations
+- [API Keys](api-keys) — set up Resend, NewsAPI, Gemini, and Telegram
+- [Deployment](deployment) — automate with GitHub Actions

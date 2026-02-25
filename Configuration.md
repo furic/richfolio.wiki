@@ -92,4 +92,4 @@ The `intradayAlerts` section controls when intraday checks send alerts. All fiel
 When your holdings change:
 
 - **Locally**: Edit `config.json` directly
-- **GitHub Actions**: Update the `CONFIG_JSON` secret with the new JSON content (see [Deployment](Deployment))
+- **GitHub Actions**: Update the `CONFIG_JSON` secret with the new JSON content (see [Deployment](deployment))

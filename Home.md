@@ -41,7 +41,7 @@ npm run intraday  # Intraday alert check (compares vs morning)
 npm run weekly    # Weekly rebalancing report
 ```
 
-See [Getting Started](Getting-Started) for full prerequisites, or jump to [API Keys](API-Keys) if you just need to set up services.
+See [Getting Started](getting-started) for full prerequisites, or jump to [API Keys](api-keys) if you just need to set up services.
 
 ---
 
@@ -49,11 +49,11 @@ See [Getting Started](Getting-Started) for full prerequisites, or jump to [API K
 
 | Page | Description |
 |------|-------------|
-| [Features](Features) | What Richfolio does — all 10 capabilities explained |
-| [Getting Started](Getting-Started) | Prerequisites, installation, and first run |
-| [Configuration](Configuration) | `config.json` field reference, ticker formats, tips |
-| [API Keys](API-Keys) | Step-by-step setup for Resend, NewsAPI, Gemini, Telegram |
-| [Deployment](Deployment) | GitHub Actions, secrets, schedule customization |
-| [How It Works](How-It-Works) | Architecture, data pipeline, analysis logic |
-| [Troubleshooting](Troubleshooting) | Common errors and fixes |
-| [References](References) | Prior art and design influences |
+| [Features](features) | What Richfolio does — all 10 capabilities explained |
+| [Getting Started](getting-started) | Prerequisites, installation, and first run |
+| [Configuration](configuration) | `config.json` field reference, ticker formats, tips |
+| [API Keys](api-keys) | Step-by-step setup for Resend, NewsAPI, Gemini, Telegram |
+| [Deployment](deployment) | GitHub Actions, secrets, schedule customization |
+| [How It Works](how-it-works) | Architecture, data pipeline, analysis logic |
+| [Troubleshooting](troubleshooting) | Common errors and fixes |
+| [References](references) | Prior art and design influences |

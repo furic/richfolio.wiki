@@ -1,3 +1,2 @@
 ---
-
-[Back to Richfolio repository](https://github.com/furic/richfolio) | [Report an issue](https://github.com/furic/richfolio/issues)
+[Back to Repository](https://github.com/furic/richfolio) | [Documentation Site](https://furic.github.io/richfolio/)
