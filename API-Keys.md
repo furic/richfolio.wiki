@@ -9,6 +9,8 @@ cp .env.example .env
 ---
 
 ## Resend (Email) — Required
+
+
 Resend delivers the HTML email reports.
 
 1. Go to [resend.com](https://resend.com) and sign up
@@ -24,6 +26,8 @@ Resend delivers the HTML email reports.
 ---
 
 ## Recipient Email — Required
+
+
 ```
 RECIPIENT_EMAIL=you@example.com
 ```
@@ -33,6 +37,8 @@ Must match your Resend account email unless you've verified a custom domain.
 ---
 
 ## NewsAPI (Headlines) — Optional
+
+
 Provides top headlines per ticker for the daily brief.
 
 1. Go to [newsapi.org](https://newsapi.org) and sign up
@@ -47,6 +53,8 @@ Provides top headlines per ticker for the daily brief.
 ---
 
 ## Google Gemini (AI Analysis) — Optional
+
+
 Powers the AI buy recommendations with Gemini 2.5 Flash.
 
 1. Go to [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
@@ -61,6 +69,8 @@ Powers the AI buy recommendations with Gemini 2.5 Flash.
 ---
 
 ## Telegram Bot — Optional
+
+
 Delivers condensed summaries to your Telegram account.
 
 ### Create the bot

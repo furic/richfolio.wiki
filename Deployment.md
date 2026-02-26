@@ -30,6 +30,7 @@ Go to your forked repo on GitHub → **Settings** → **Secrets and variables** 
 | `TELEGRAM_BOT_TOKEN` | Your Telegram bot token | No |
 | `TELEGRAM_CHAT_ID` | Your Telegram chat ID | No |
 
+
 > **For `CONFIG_JSON`:** Open your `config.json`, select all, copy, and paste the entire JSON content as the secret value.
 
 ---
