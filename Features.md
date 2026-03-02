@@ -145,7 +145,7 @@ An alert fires only when:
 
 Alerts are delivered via email and Telegram with a focused format showing the morning vs current comparison, price change, AI reasoning, and limit order price for STRONG BUY signals. No alert = no message — you only hear from Richfolio when it matters.
 
-All thresholds are configurable via the `intradayAlerts` section in `config.json`. See [Configuration](Configuration) for details.
+All thresholds are configurable via the `intradayAlerts` section in `config.json`. See [[Configuration|Configuration]] for details.
 
 ![Intraday Alert](https://raw.githubusercontent.com/furic/richfolio/main/docs/screenshots/intraday-alert.png)
 

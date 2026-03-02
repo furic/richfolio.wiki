@@ -203,11 +203,16 @@ Add these secrets:
 | `NEWS_API_KEY` | Your NewsAPI key | No |
 | `GEMINI_API_KEY` | Your Gemini API key | No |
 | `RECIPIENT_EMAIL` | Your email address | Yes |
-| `CONFIG_JSON` | Full contents of your `config.json` file | Yes |
 | `TELEGRAM_BOT_TOKEN` | Your Telegram bot token | No |
 | `TELEGRAM_CHAT_ID` | Your Telegram chat ID | No |
 
-**For `CONFIG_JSON`:** Open `config.json`, select all, copy, and paste the entire JSON content as the secret value.
+Then switch to the **Variables** tab and add:
+
+| Variable | Value | Required |
+|----------|-------|----------|
+| `CONFIG_JSON` | Full contents of your `config.json` file | Yes |
+
+**For `CONFIG_JSON`:** Open `config.json`, select all, copy, and paste the entire JSON content as the variable value. Using a variable (instead of a secret) lets you view and edit your portfolio config directly in the GitHub UI.
 
 ### Schedule
 
@@ -223,7 +228,7 @@ GitHub disables Actions on newly forked repos by default. Go to your fork → **
 
 ### Updating your portfolio
 
-When your holdings change, update the `CONFIG_JSON` secret on GitHub with your new `config.json` content. The next scheduled run will use the updated data.
+When your holdings change, update the `CONFIG_JSON` variable on GitHub (Settings → Secrets and variables → Actions → Variables tab). The next scheduled run will use the updated data.
 
 ### Pulling upstream updates
 
@@ -266,7 +271,7 @@ Cron is always UTC. Common timezone conversions:
 Resend free tier restriction. Set `RECIPIENT_EMAIL` to your Resend account email, or verify a custom domain on Resend.
 
 ### "GEMINI_API_KEY quota: limit 0"
-New keys need time to activate. Wait 5–10 minutes, then try enabling the [Generative Language API](https://console.cloud.google.com/apis/library) in Google Cloud Console, and adding billing details in [AI Studio](https://aistudio.google.com) (free tier is fine). See [Troubleshooting](Troubleshooting) for full steps.
+New keys need time to activate. Wait 5–10 minutes, then try enabling the [Generative Language API](https://console.cloud.google.com/apis/library) in Google Cloud Console, and adding billing details in [AI Studio](https://aistudio.google.com) (free tier is fine). See [[Troubleshooting|Troubleshooting]] for full steps.
 
 ### "fetch failed — internal-error" for a ticker
 Yahoo Finance occasionally has issues with specific tickers. The ticker is skipped and everything else continues normally.

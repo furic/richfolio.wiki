@@ -32,7 +32,7 @@ npm install
 cp config.example.json config.json
 ```
 
-Edit `config.json` with your target allocations and current holdings. See [Configuration](Configuration) for the full field reference.
+Edit `config.json` with your target allocations and current holdings. See [[Configuration|Configuration]] for the full field reference.
 
 ### API Keys (`.env`)
 
@@ -40,7 +40,7 @@ Edit `config.json` with your target allocations and current holdings. See [Confi
 cp .env.example .env
 ```
 
-Add your API keys. At minimum you need `RESEND_API_KEY` and `RECIPIENT_EMAIL`. See [API Keys](API-Keys) for step-by-step instructions for each service.
+Add your API keys. At minimum you need `RESEND_API_KEY` and `RECIPIENT_EMAIL`. See [[API Keys|API-Keys]] for step-by-step instructions for each service.
 
 ---
 
@@ -63,6 +63,6 @@ Check your email and Telegram for the results.
 
 ## What's Next
 
-- [Configuration](Configuration) — customize your portfolio allocations
-- [API Keys](API-Keys) — set up Resend, NewsAPI, Gemini, and Telegram
-- [Deployment](Deployment) — automate with GitHub Actions
+- [[Configuration|Configuration]] — customize your portfolio allocations
+- [[API Keys|API-Keys]] — set up Resend, NewsAPI, Gemini, and Telegram
+- [[Deployment|Deployment]] — automate with GitHub Actions

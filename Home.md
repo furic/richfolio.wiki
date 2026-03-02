@@ -10,7 +10,7 @@ A zero-maintenance portfolio monitoring system. Set your target allocations once
 
 Every morning, Richfolio fetches live market data, runs allocation analysis, generates AI buy recommendations, and delivers a polished report to your inbox and Telegram.
 
-![Daily Brief](https://raw.githubusercontent.com/furic/richfolio/main/docs/screenshots/morning-debrief.png)
+\![Daily Brief](https://raw.githubusercontent.com/furic/richfolio/main/docs/screenshots/morning-debrief.png)
 
 | Component | Service | Cost |
 |-----------|---------|------|
@@ -41,7 +41,7 @@ npm run intraday  # Intraday alert check (compares vs morning)
 npm run weekly    # Weekly rebalancing report
 ```
 
-See [Getting Started](Getting-Started) for full prerequisites, or jump to [API Keys](API-Keys) if you just need to set up services.
+See [[Getting Started]] for full prerequisites, or jump to [[API Keys]] if you just need to set up services.
 
 ---
 
@@ -49,11 +49,11 @@ See [Getting Started](Getting-Started) for full prerequisites, or jump to [API K
 
 | Page | Description |
 |------|-------------|
-| [Features](Features) | What Richfolio does — all 10 capabilities explained |
-| [Getting Started](Getting-Started) | Prerequisites, installation, and first run |
-| [Configuration](Configuration) | `config.json` field reference, ticker formats, tips |
-| [API Keys](API-Keys) | Step-by-step setup for Resend, NewsAPI, Gemini, Telegram |
-| [Deployment](Deployment) | GitHub Actions, secrets, schedule customization |
-| [How It Works](How-It-Works) | Architecture, data pipeline, analysis logic |
-| [Troubleshooting](Troubleshooting) | Common errors and fixes |
-| [References](References) | Prior art and design influences |
+| [[Features]] | What Richfolio does — all 14 capabilities explained |
+| [[Getting Started]] | Prerequisites, installation, and first run |
+| [[Configuration]] | `config.json` field reference, ticker formats, tips |
+| [[API Keys]] | Step-by-step setup for Resend, NewsAPI, Gemini, Telegram |
+| [[Deployment]] | GitHub Actions, variables, schedule customization |
+| [[How It Works]] | Architecture, data pipeline, analysis logic |
+| [[Troubleshooting]] | Common errors and fixes |
+| [[References]] | Prior art and design influences |
